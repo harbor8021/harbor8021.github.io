@@ -1,0 +1,883 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>华威游戏逃离清华合集_华威游戏逃离清华全关卡攻略_华威游戏逃离清华通关技巧</title>
+<meta name="description" content="华威游戏逃离清华合集官方专题，收录全部关卡介绍、通关思路与隐藏彩蛋，附玩家评分、常见问题与最新更新日志。">
+<meta name="keywords" content="华威游戏逃离清华合集,华威游戏,逃离清华,解谜游戏,通关攻略">
+<meta name="author" content="华威游戏工作室">
+<meta property="og:title" content="华威游戏逃离清华合集_华威游戏逃离清华全关卡攻略_华威游戏逃离清华通关技巧">
+<meta property="og:description" content="华威游戏逃离清华合集官方专题，收录全部关卡介绍、通关思路与隐藏彩蛋，附玩家评分、常见问题与最新更新日志。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.huawei-game.cn/escape-tsinghua-collection/">
+<style>
+  :root{
+    --brand:#1f6f6b;
+    --brand-dark:#134b48;
+    --brand-light:#e6f2f1;
+    --accent:#e08a3c;
+    --accent-light:#fdf1e4;
+    --ink:#1c2529;
+    --ink-soft:#4a5a60;
+    --line:#d8e2e1;
+    --bg:#f6f9f9;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(19,75,72,.10);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,1.05vw,17px);
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-dark);text-decoration:none;}
+  a:hover{color:var(--accent);}
+  ::selection{background:var(--brand);color:#fff;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px;}
+  .wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+
+  /* header */
+  header.site-head{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .head-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.1rem;color:var(--brand-dark);letter-spacing:.02em;}
+  .logo-mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#2c9c95);display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:700;}
+  nav.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;}
+  nav.main-nav a{display:block;padding:.5rem .7rem;border-radius:8px;font-size:.94rem;color:var(--ink-soft);}
+  nav.main-nav a:hover,nav.main-nav a.active{background:var(--brand-light);color:var(--brand-dark);}
+  .burger{display:none;background:none;border:1px solid var(--line);border-radius:9px;width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;}
+  .burger span{display:block;width:20px;height:2px;background:var(--brand-dark);transition:.25s;}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(160deg,#eaf4f3 0%,#f7fbfb 55%,#fdf4e9 100%);
+    border-bottom:1px solid var(--line);
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;
+    background:radial-gradient(circle,rgba(31,111,107,.14),transparent 68%);
+  }
+  .hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.2rem 0 3.4rem;}
+  .hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.35;margin:0 0 1rem;color:var(--brand-dark);}
+  .hero h1 em{font-style:normal;color:var(--accent);}
+  .hero p.lead{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.6rem;}
+  .btn-row{display:flex;flex-wrap:wrap;gap:.7rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:999px;
+    font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s;
+    font-family:inherit;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,107,.28);}
+  .btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);}
+  .btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+  .btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);}
+  .hero-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;}
+  .hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+  .hero-stats div{font-size:.86rem;color:var(--ink-soft);}
+  .hero-stats strong{display:block;font-size:1.35rem;color:var(--brand-dark);}
+
+  /* sections */
+  section{padding:3.2rem 0;}
+  .sec-head{max-width:60ch;margin-bottom:1.8rem;}
+  .sec-head .kicker{display:inline-block;font-size:.78rem;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:.5rem;text-transform:uppercase;}
+  .sec-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .6rem;color:var(--brand-dark);}
+  .sec-head p{color:var(--ink-soft);margin:0;}
+
+  /* intro */
+  .intro-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+  .pillar{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;transition:.25s;box-shadow:0 2px 10px rgba(19,75,72,.05);}
+  .pillar:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfdcda;}
+  .pillar h3{margin:.6rem 0 .5rem;font-size:1.05rem;color:var(--brand-dark);}
+  .pillar p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+  .pillar .num{font-size:1.6rem;font-weight:800;color:#cfe5e3;line-height:1;}
+
+  /* filters */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;margin-bottom:1.5rem;}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+    padding:.42rem 1rem;font-size:.88rem;cursor:pointer;font-family:inherit;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;min-width:220px;}
+  .search-box input{border:none;outline:none;background:transparent;font-family:inherit;font-size:.9rem;width:100%;color:var(--ink);}
+
+  /* level cards */
+  .grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:.28s;box-shadow:0 2px 10px rgba(19,75,72,.05);
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfdcda;}
+  .card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-light);}
+  .card-media img{width:100%;height:100%;object-fit:cover;transition:.5s;}
+  .card:hover .card-media img{transform:scale(1.06);}
+  .badge{
+    position:absolute;top:.7rem;left:.7rem;background:rgba(19,75,72,.88);color:#fff;
+    font-size:.74rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.04em;
+  }
+  .card-body{padding:1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+  .card-body h3{margin:0;font-size:1.04rem;color:var(--brand-dark);}
+  .card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1;}
+  .meta-row{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:#7c8c91;}
+  .card-actions{display:flex;align-items:center;gap:.5rem;padding-top:.4rem;border-top:1px dashed var(--line);margin-top:.3rem;}
+  .icon-btn{
+    display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+    border-radius:999px;padding:.3rem .75rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+    font-family:inherit;transition:.2s;
+  }
+  .icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+  .icon-btn.liked{background:var(--accent-light);border-color:#f0c391;color:#b3611a;}
+  .icon-btn.saved{background:var(--brand-light);border-color:#a9d2ce;color:var(--brand-dark);}
+  .empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.5rem 0;font-size:.95rem;}
+
+  /* news */
+  .news-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+  .news-item{display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;transition:.25s;}
+  .news-item:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+  .news-item img{width:130px;height:92px;object-fit:cover;border-radius:10px;flex:0 0 auto;}
+  .news-item h3{margin:0 0 .3rem;font-size:.98rem;color:var(--brand-dark);}
+  .news-item p{margin:0;font-size:.87rem;color:var(--ink-soft);}
+  .news-item time{display:block;font-size:.78rem;color:#8b9a9f;margin-top:.35rem;}
+
+  /* tips */
+  .tips-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start;}
+  .tips-list{counter-reset:t;list-style:none;margin:0;padding:0;display:grid;gap:.85rem;}
+  .tips-list li{
+    background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+    border-radius:10px;padding:.9rem 1.1rem;font-size:.93rem;color:var(--ink-soft);
+  }
+  .tips-list li strong{color:var(--brand-dark);}
+  .quote-card{background:linear-gradient(150deg,#134b48,#1f6f6b);color:#e9f5f4;border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);}
+  .quote-card h3{margin:0 0 .7rem;color:#fff;font-size:1.05rem;}
+  .quote-card p{margin:0 0 .9rem;font-size:.93rem;color:#d7eae8;}
+  .quote-card .sign{font-size:.85rem;color:#a9cfcb;}
+
+  /* faq */
+  .faq{display:grid;gap:.7rem;max-width:900px;}
+  details.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;transition:.2s;}
+  details.faq-item[open]{border-color:#a9d2ce;box-shadow:0 4px 16px rgba(19,75,72,.08);}
+  details.faq-item summary{cursor:pointer;list-style:none;padding:.85rem 0;font-weight:600;color:var(--brand-dark);font-size:.96rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+  details.faq-item summary::-webkit-details-marker{display:none;}
+  details.faq-item summary::after{content:"+";color:var(--accent);font-size:1.2rem;line-height:1;transition:.2s;}
+  details.faq-item[open] summary::after{transform:rotate(45deg);}
+  details.faq-item .answer{padding:0 0 1rem;color:var(--ink-soft);font-size:.92rem;}
+
+  /* community */
+  .join-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+  .join-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;text-align:center;transition:.25s;}
+  .join-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+  .join-card .ico{width:52px;height:52px;margin:0 auto .8rem;border-radius:14px;background:var(--brand-light);display:grid;place-items:center;color:var(--brand-dark);font-weight:800;}
+  .join-card h3{margin:0 0 .4rem;font-size:1rem;color:var(--brand-dark);}
+  .join-card p{margin:0;font-size:.88rem;color:var(--ink-soft);}
+
+  /* footer */
+  footer.site-foot{background:#0f3d3a;color:#bcd8d5;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.13);}
+  footer.site-foot h4{color:#fff;margin:0 0 .8rem;font-size:.95rem;}
+  footer.site-foot p{font-size:.87rem;margin:0 0 .5rem;color:#a8c7c4;}
+  footer.site-foot ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+  footer.site-foot ul a{color:#a8c7c4;font-size:.87rem;}
+  footer.site-foot ul a:hover{color:#fff;}
+  .foot-bottom{padding-top:1.1rem;font-size:.8rem;color:#7fa5a2;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;}
+
+  /* toast & back to top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+    background:#134b48;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+    box-shadow:0 10px 28px rgba(0,0,0,.22);transition:.3s;z-index:99;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 8px 22px rgba(31,111,107,.35);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand-dark);}
+
+  /* modal */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(12,40,38,.55);display:none;place-items:center;z-index:120;padding:1rem;
+  }
+  .modal-mask.show{display:grid;}
+  .modal{background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.7rem;box-shadow:0 20px 50px rgba(0,0,0,.3);max-height:86vh;overflow:auto;}
+  .modal h3{margin:0 0 .8rem;color:var(--brand-dark);font-size:1.1rem;}
+  .modal p{font-size:.92rem;color:var(--ink-soft);margin:0 0 .8rem;}
+  .modal .field{display:flex;flex-direction:column;gap:.3rem;margin-bottom:.9rem;}
+  .modal label{font-size:.84rem;color:var(--ink-soft);}
+  .modal input,.modal textarea{
+    border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;font-size:.9rem;color:var(--ink);
+  }
+  .modal input:focus,.modal textarea:focus{outline:2px solid var(--brand);outline-offset:1px;}
+  .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.4rem;}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;padding:2.4rem 0 2.6rem;}
+    .hero-figure{order:-1;}
+    .intro-grid,.grid-cards,.join-grid{grid-template-columns:repeat(2,1fr);}
+    .tips-wrap{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .burger{display:flex;}
+    nav.main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:0 12px 24px rgba(19,75,72,.12);}
+    nav.main-nav.open{display:block;}
+    nav.main-nav ul{flex-direction:column;padding:.6rem 1.2rem 1rem;}
+    nav.main-nav a{padding:.75rem .8rem;border-radius:10px;font-size:1rem;}
+    section{padding:2.4rem 0;}
+    .intro-grid,.grid-cards,.news-list,.join-grid{grid-template-columns:1fr;}
+    .news-item{flex-direction:column;}
+    .news-item img{width:100%;height:170px;}
+    .hero-stats{gap:1.1rem;}
+    .foot-grid{grid-template-columns:1fr;}
+    .toolbar{flex-direction:column;align-items:stretch;}
+    .search-box{width:100%;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="#top" class="logo">
+      <span class="logo-mark">华威</span>
+      华威游戏逃离清华合集
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">专题概览</a></li>
+        <li><a href="#levels">关卡合集</a></li>
+        <li><a href="#news">更新资讯</a></li>
+        <li><a href="#tips">通关心得</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">玩家社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <h1>华威游戏<em>逃离清华合集</em>：一场关于观察、推理与耐心的校园解谜之旅</h1>
+        <p class="lead">
+          《华威游戏逃离清华合集》把校园里最熟悉的角落重新编排成章节式谜题：图书馆的闭馆钟声、实验室的编号柜、湖畔的旧路牌，都会成为线索的一部分。本合集整理全部已上线关卡、隐藏彩蛋与更新记录，帮助新玩家快速进入状态，也方便老玩家回看完整流程。
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#levels">浏览关卡合集</a>
+          <a class="btn btn-ghost" href="#tips">查看通关心得</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>18</strong>已上线关卡</div>
+          <div><strong>96%</strong>玩家推荐度</div>
+          <div><strong>2026/12/03</strong>资料更新</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/huawei-escape-tsinghua-cover/900/620" alt="华威游戏逃离清华合集封面场景：傍晚的校园钟楼与林荫道" width="900" height="620" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Collection Overview</span>
+        <h2>合集概览：为什么值得完整玩一遍</h2>
+        <p>华威游戏逃离清华合集不是简单的关卡堆叠，而是一条被重新串起来的校园动线。从日间教学楼到夜间实验区，玩家需要在有限时间内完成观察、推理与协作。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="pillar">
+          <div class="num">01</div>
+          <h3>线索真实可感的校园地图</h3>
+          <p>合集以真实校园空间关系为蓝本，建筑之间的步行距离、门牌编号规律、开放时间表都会影响解法。玩家在熟悉的地标之间移动，推理过程更贴近直觉，也更容易记住路线。</p>
+        </article>
+        <article class="pillar">
+          <div class="num">02</div>
+          <h3>难度曲线温和递进</h3>
+          <p>前六关以观察类谜题为主，重在熟悉交互方式；中段加入声音与光影线索；后段则考验多线索并行的统筹能力。整体难度呈阶梯式上升，不会出现前期过难劝退的情况。</p>
+        </article>
+        <article class="pillar">
+          <div class="num">03</div>
+          <h3>可重复游玩的隐藏层</h3>
+          <p>多数关卡埋有与主线无关的彩蛋，例如重复出现的编号、旧海报上的日期和被忽略的旁白。找到它们不会影响通关评价，但会解锁额外的记录条目，适合喜欢深挖细节的玩家。</p>
+        </article>
+        <article class="pillar">
+          <div class="num">04</div>
+          <h3>友好的辅助与提示系统</h3>
+          <p>卡关时可以选择分级提示，从模糊方向到具体操作逐步放开，避免一次性剧透。提示消耗的并非付费道具，而是本关时间，这让求助仍然保留了解谜的成就感。</p>
+        </article>
+        <article class="pillar">
+          <div class="num">05</div>
+          <h3>短时段的完整游戏体验</h3>
+          <p>单关时长多集中在 8 至 20 分钟，适合碎片时间游玩。合集支持按章节重新进入，已通关的标记会保留，方便回访旧关卡寻找遗漏的隐藏线索。</p>
+        </article>
+        <article class="pillar">
+          <div class="num">06</div>
+          <h3>持续维护的更新节奏</h3>
+          <p>制作组按季度补充新章节，并依据玩家反馈调整提示文本与判定范围。每次更新都会同步修正少数容易产生歧义的描述，让合集整体体验越来越稳定。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="levels">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Level Collection</span>
+        <h2>关卡合集：按章节快速定位</h2>
+        <p>使用标签筛选或搜索框查找关卡名称，点击爱心与收藏可记录你的偏好，本页状态仅在当前浏览中生效。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="关卡标签筛选">
+          <button class="chip active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="观察" type="button">观察类</button>
+          <button class="chip" data-tag="推理" type="button">推理类</button>
+          <button class="chip" data-tag="协作" type="button">协作类</button>
+          <button class="chip" data-tag="采集" type="button">采集类</button>
+        </div>
+        <div class="search-box">
+          <label for="levelSearch" class="visually-hidden" style="position:absolute;left:-9999px;">搜索关卡</label>
+          <input id="levelSearch" type="search" placeholder="搜索关卡名称或关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid-cards" id="levelGrid">
+        <article class="card" data-tag="观察" data-name="闭馆前的图书卡">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/hw-lib-card/640/400" alt="华威游戏逃离清华合集关卡：闭馆前的图书卡，书架与借阅卡特写" loading="lazy" width="640" height="400">
+            <span class="badge">第一章</span>
+          </div>
+          <div class="card-body">
+            <h3>闭馆前的图书卡</h3>
+            <p>闭馆广播响起后，借阅台上的图书卡顺序被打乱。玩家需要依据书脊颜色与编号规律复原顺序，并找出被抽走的那一张。难度低，是非常合适的入门关卡。</p>
+            <div class="meta-row"><span>观察类</span><span>·</span><span>约 9 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="为闭馆前的图书卡点赞">♥ <span class="count">128</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏闭馆前的图书卡">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="推理" data-name="编号柜里的回声">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/hw-locker/640/400" alt="华威游戏逃离清华合集关卡：编号柜里的回声，一整排带数字的储物柜" loading="lazy" width="640" height="400">
+            <span class="badge">第二章</span>
+          </div>
+          <div class="card-body">
+            <h3>编号柜里的回声</h3>
+            <p>实验区走廊的储物柜在深夜发出规律的敲击声。玩家需要把三次敲击间隔转换成柜门编号组合，并留意柜门上的旧标签。线索之间彼此印证，属于纯粹的推理型设计。</p>
+            <div class="meta-row"><span>推理类</span><span>·</span><span>约 13 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="为编号柜里的回声点赞">♥ <span class="count">214</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏编号柜里的回声">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="观察" data-name="湖畔旧路牌">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/hw-lake-sign/640/400" alt="华威游戏逃离清华合集关卡：湖畔旧路牌，水边立着的旧式指示牌" loading="lazy" width="640" height="400">
+            <span class="badge">第二章</span>
+          </div>
+          <div class="card-body">
+            <h3>湖畔旧路牌</h3>
+            <p>湖边的路牌指向出现了矛盾，玩家要结合雾气散去的方向与倒影中的箭头，判断真实指向。此关对观察角度要求较高，建议多转动视角再下结论。</p>
+            <div class="meta-row"><span>观察类</span><span>·</span><span>约 11 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="为湖畔旧路牌点赞">♥ <span class="count">176</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏湖畔旧路牌">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="协作" data-name="两盏灯的时差">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/hw-two-lamps/640/400" alt="华威游戏逃离清华合集关卡：两盏灯的时差，走廊两端交替亮起的灯" loading="lazy" width="640" height="400">
+            <span class="badge">第三章</span>
+          </div>
+          <div class="card-body">
+            <h3>两盏灯的时差</h3>
+            <p>走廊两端的灯以不同节奏亮灭，玩家需要同步两处操作并记录时间差。该关卡鼓励双人配合，也提供单人双控模式，是合集中少见的时间协作关卡。</p>
+            <div class="meta-row"><span>协作类</span><span>·</span><span>约 15 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="为两盏灯的时差点赞">♥ <span class="count">302</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏两盏灯的时差">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="采集" data-name="零散的实验标签">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/hw-lab-tags/640/400" alt="华威游戏逃离清华合集关卡：零散的实验标签，实验台上的标签纸与器皿" loading="lazy" width="640" height="400">
+            <span class="badge">第三章</span>
+          </div>
+          <div class="card-body">
+            <h3>零散的实验标签</h3>
+            <p>实验台上散落着写有元素代号的标签，玩家需要收集标签并按周期表位置排列，才能打开旁边的样品柜。采集过程需要留意被遮住的角落。</p>
+            <div class="meta-row"><span>采集类</span><span>·</span><span>约 12 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="为零散的实验标签点赞">♥ <span class="count">145</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏零散的实验标签">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="推理" data-name="钟楼的最后一响">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/hw-clock/640/400" alt="华威游戏逃离清华合集关卡：钟楼的最后一响，夜色中的钟楼轮廓" loading="lazy" width="640" height="400">
+            <span class="badge">终章</span>
+          </div>
+          <div class="card-body">
+            <h3>钟楼的最后一响</h3>
+            <p>作为合集的收束关卡，钟楼把前面所有出现过的编号、日期与路牌线索汇总起来。玩家需在钟声停止前完成最终排列，节奏紧张但逻辑清晰，通关后回看别有意味。</p>
+            <div class="meta-row"><span>推理类</span><span>·</span><span>约 18 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="为钟楼的最后一响点赞">♥ <span class="count">468</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏钟楼的最后一响">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的关卡，换一个关键词试试吧。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Updates</span>
+        <h2>更新资讯与开发动态</h2>
+        <p>华威游戏逃离清华合集保持季度更新节奏，以下为近期公开的版本说明与玩家活动记录。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/hw-news-1/320/220" alt="华威游戏逃离清华合集更新资讯配图：黄昏下的教学楼外立面" loading="lazy" width="320" height="220">
+          <div>
+            <h3>冬季补丁上线：提示文本全面校对</h3>
+            <p>本次更新重新梳理了十一处容易出现误解的描述，并将“两盏灯的时差”中单双人模式的切换入口移到了更显眼的位置。</p>
+            <time datetime="2026-11-28">2026年11月28日</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/hw-news-2/320/220" alt="华威游戏逃离清华合集更新资讯配图：摆放整齐的旧书与卡片" loading="lazy" width="320" height="220">
+          <div>
+            <h3>隐藏彩蛋收集榜首次公开</h3>
+            <p>制作组公布了全服彩蛋发现率排行，“编号柜里的回声”中的一个旧标签以极低发现率位居首位，社区随之掀起回访热潮。</p>
+            <time datetime="2026-11-12">2026年11月12日</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/hw-news-3/320/220" alt="华威游戏逃离清华合集更新资讯配图：夜色中的校园路灯" loading="lazy" width="320" height="220">
+          <div>
+            <h3>线下试玩会完成首批玩家反馈</h3>
+            <p>试玩会聚焦后段关卡的时间压力与节奏感，多数参与者建议保留紧张氛围，同时增加更清晰的阶段提示，相关调整已在规划中。</p>
+            <time datetime="2026-10-30">2026年10月30日</time>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/hw-news-4/320/220" alt="华威游戏逃离清华合集更新资讯配图：湖面反光与岸边指示牌" loading="lazy" width="320" height="220">
+          <div>
+            <h3>移动端触控优化进入测试阶段</h3>
+            <p>针对小屏设备的观察类关卡，操作区域与视角灵敏度均已重新调校，旋转视角时不再容易误触交互按钮。</p>
+            <time datetime="2026-10-08">2026年10月8日</time>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Play Notes</span>
+        <h2>通关心得：把线索当成地图来读</h2>
+        <p>下面这些经验来自大量玩家反馈与内部测试记录，适用于华威游戏逃离清华合集的全部章节。</p>
+      </div>
+      <div class="tips-wrap">
+        <ol class="tips-list">
+          <li><strong>先走完一圈再动手。</strong>多数关卡的空间并不大，先把所有可交互点看一遍，往往能省掉一半试错时间。</li>
+          <li><strong>留意重复出现的数字。</strong>编号、日期、时间点在合集里通常不是装饰，它们会跨关卡形成呼应。</li>
+          <li><strong>提示要分级使用。</strong>先看方向性提示，实在卡住再打开具体操作提示，这样能保留更多自己解开的乐趣。</li>
+          <li><strong>记录光影变化。</strong>部分关卡的关键线索只在特定视角或特定时间窗口出现，转动视角时多停留一会儿。</li>
+          <li><strong>不要忽略声音。</strong>敲击间隔、广播内容与提示音的长短，都可能藏着编号信息。</li>
+          <li><strong>通关后回到旧章节。</strong>拿到后续章节点出的信息后，前面几关往往会出现新的可交互内容。</li>
+        </ol>
+        <aside class="quote-card">
+          <h3>制作组的一句话</h3>
+          <p>“我们想做的不是让人卡住的谜题，而是让人停下来看一眼校园的谜题。华威游戏逃离清华合集里的每一个地标，都希望玩家在解开之后，会想起自己也曾经在那里停留过。”</p>
+          <p class="sign">—— 华威游戏工作室 关卡设计组</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题解答</h2>
+        <p>关于华威游戏逃离清华合集的玩法、时长与更新，这里汇总了被问到最多的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>华威游戏逃离清华合集适合第一次接触的玩家吗？</summary>
+          <div class="answer">适合。合集的前六关以观察类谜题为主，交互方式统一，几乎没有需要提前掌握的前置知识。建议从“闭馆前的图书卡”开始，熟悉操作后再进入后段章节。</div>
+        </details>
+        <details class="faq-item">
+          <summary>完整通关大概需要多长时间？</summary>
+          <div class="answer">按常规节奏计算，全部十八关约需 4 至 6 小时。若想找齐隐藏彩蛋，时长会增加到 7 小时左右。玩家可以按章节分段游玩，通关标记会自动保留。</div>
+        </details>
+        <details class="faq-item">
+          <summary>卡关时除了提示系统还有别的办法吗？</summary>
+          <div class="answer">可以前往玩家社区查看其他玩家的走心分享，也可以在讨论区描述你当前看到的现象。社区鼓励先给出思路而不是直接给答案，让求助过程更有参与感。</div>
+        </details>
+        <details class="faq-item">
+          <summary>隐藏彩蛋会影响通关评价吗？</summary>
+          <div class="answer">不会。彩蛋属于额外内容，完成与否都不影响关卡评价。它们的作用是解锁记录条目，帮助玩家理解某些线索背后的来历。</div>
+        </details>
+        <details class="faq-item">
+          <summary>后续还会增加新的章节吗？</summary>
+          <div class="answer">会。华威游戏逃离清华合集按季度更新，下一批章节已经进入制作阶段，主题方向会围绕校园里的更多公共空间展开。</div>
+        </details>
+        <details class="faq-item">
+          <summary>不同设备之间的进度能同步吗？</summary>
+          <div class="answer">目前支持在同一账号下同步章节进度与彩蛋记录。操作设置则按设备单独保存，方便玩家在不同屏幕上使用各自习惯的灵敏度。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Community</span>
+        <h2>玩家社区与参与方式</h2>
+        <p>华威游戏逃离清华合集的许多细节优化都来自玩家反馈，欢迎把你发现的线索与想法告诉制作组。</p>
+      </div>
+      <div class="join-grid">
+        <article class="join-card">
+          <div class="ico">✎</div>
+          <h3>投稿你的解法</h3>
+          <p>把你的过关思路整理成文字或截图投稿，被收录的稿件会标注作者署名并展示在社区精选区。</p>
+          <button class="btn btn-primary submit-open" type="button" style="margin-top:1rem;">打开投稿入口</button>
+        </article>
+        <article class="join-card">
+          <div class="ico">◎</div>
+          <h3>彩蛋线索共享</h3>
+          <p>发现隐藏线索后可以在讨论区留下位置提示，让更多玩家有机会亲眼看到这些藏在校园角落里的细节。</p>
+          <button class="btn btn-ghost copy-link" type="button" style="margin-top:1rem;">复制本页链接</button>
+        </article>
+        <article class="join-card">
+          <div class="ico">!</div>
+          <h3>问题反馈</h3>
+          <p>遇到判定异常、文本歧义或操作不顺的情况，可以直接提交反馈，制作组会逐条记录并安排复核。</p>
+          <button class="btn btn-ghost report-open" type="button" style="margin-top:1rem;">提交反馈</button>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>华威游戏逃离清华合集</h4>
+        <p>专注校园主题解谜的华威游戏专题页，持续整理华威游戏逃离清华合集的关卡资料、通关思路与更新记录，陪伴每一位喜欢慢下来观察的玩家。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#intro">专题概览</a></li>
+          <li><a href="#levels">关卡合集</a></li>
+          <li><a href="#news">更新资讯</a></li>
+          <li><a href="#tips">通关心得</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词索引</h4>
+        <ul>
+          <li><a href="#levels">华威游戏逃离清华合集关卡</a></li>
+          <li><a href="#tips">逃离清华解谜线索</a></li>
+          <li><a href="#faq">华威游戏通关攻略</a></li>
+          <li><a href="#join">校园解谜玩家社区</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 华威游戏工作室 · 华威游戏逃离清华合集专题</span>
+      <span>资料更新于 2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿你的过关思路</h3>
+    <p>填写以下信息后提交，制作组会在七个工作日内完成审阅并回复。</p>
+    <form id="submitForm">
+      <div class="field">
+        <label for="authorName">署名</label>
+        <input id="authorName" type="text" placeholder="例如：湖畔的观察者" required>
+      </div>
+      <div class="field">
+        <label for="authorNote">思路摘要</label>
+        <textarea id="authorNote" rows="4" placeholder="描述你在华威游戏逃离清华合集中的关键发现…" required></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close>取消</button>
+        <button class="btn btn-primary" type="submit">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">问题反馈</h3>
+    <p>请简单说明你遇到的问题，我们会逐条记录并复核。</p>
+    <form id="reportForm">
+      <div class="field">
+        <label for="reportType">问题类型</label>
+        <input id="reportType" type="text" placeholder="例如：提示文本有歧义" required>
+      </div>
+      <div class="field">
+        <label for="reportDetail">详细描述</label>
+        <textarea id="reportDetail" rows="4" placeholder="写下你遇到的关卡名称与具体现象…" required></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close>取消</button>
+        <button class="btn btn-primary" type="submit">提交反馈</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "华威游戏逃离清华合集",
+  "url": "https://www.huawei-game.cn/escape-tsinghua-collection/",
+  "description": "华威游戏逃离清华合集官方专题，收录全部关卡介绍、通关思路与隐藏彩蛋，附玩家评分、常见问题与最新更新日志。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "华威游戏工作室"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 1. 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('main-nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 2. 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#levelGrid .card'));
+  var searchInput = document.getElementById('levelSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === 'all' || tag === currentTag);
+      var kwOk = (kw === '' || name.indexOf(kw) > -1 || text.indexOf(kw) > -1);
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 3. 点赞与收藏状态切换 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var saveBtn = card.querySelector('.save-btn');
+    var countEl = likeBtn.querySelector('.count');
+
+    likeBtn.addEventListener('click', function(){
+      var liked = likeBtn.classList.toggle('liked');
+      var n = parseInt(countEl.textContent, 10);
+      countEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已点赞，谢谢你的认可' : '已取消点赞');
+    });
+
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该关卡' : '已取消收藏');
+    });
+  });
+
+  /* 4. Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 1900);
+  }
+
+  /* 5. 复制链接 */
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      var done = function(){ showToast('本页链接已复制到剪贴板'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+      }
+    });
+  });
+
+  /* 6. 弹窗：投稿与反馈 */
+  var submitModal = document.getElementById('submitModal');
+  var reportModal = document.getElementById('reportModal');
+
+  function openModal(el){
+    el.classList.add('show');
+  }
+  function closeModal(el){
+    el.classList.remove('show');
+  }
+
+  document.querySelectorAll('.submit-open').forEach(function(b){
+    b.addEventListener('click', function(){ openModal(submitModal); });
+  });
+  document.querySelectorAll('.report-open').forEach(function(b){
+    b.addEventListener('click', function(){ openModal(reportModal); });
+  });
+  document.querySelectorAll('.modal [data-close]').forEach(function(b){
+    b.addEventListener('click', function(){
+      closeModal(b.closest('.modal-mask'));
+    });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) closeModal(mask);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      closeModal(submitModal);
+      closeModal(reportModal);
+    }
+  });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal(submitModal);
+    showToast('投稿已提交，感谢你的分享');
+    this.reset();
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal(reportModal);
+    showToast('反馈已收到，我们会尽快复核');
+    this.reset();
+  });
+
+  /* 7. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 8. 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.remove('active'); });
+          var link = navLinks.find(function(a){
+            return a.getAttribute('href') === '#' + entry.target.id;
+          });
+          if(link) link.classList.add('active');
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
