@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>骑蛇难下全文免费阅读无删减版_骑蛇难下小说在线阅读_骑蛇难下章节介绍</title>
+<meta name="description" content="骑蛇难下全文免费阅读无删减版在线看，提供骑蛇难下小说章节介绍、人物关系、阅读指南与更新动态，助你顺畅追更这部都市悬疑作品。">
+<meta name="keywords" content="骑蛇难下,骑蛇难下全文免费阅读无删减版,骑蛇难下小说,在线阅读">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-deep:#12483c;
+  --brand-light:#3f9b83;
+  --accent:#d0803a;
+  --accent-soft:#f6e4d2;
+  --ink:#1b2622;
+  --ink-soft:#4a5a54;
+  --line:#dfe8e4;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,72,60,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .25vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部 */
+.topbar{background:var(--brand-deep);color:#e7f3ee;font-size:.82rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+.topbar span{opacity:.9}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--brand-deep)}
+.logo-mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-light));color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700}
+nav.main ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+nav.main a{font-size:.93rem;color:var(--ink-soft);padding:.3rem 0;border-bottom:2px solid transparent;transition:color .25s,border-color .25s}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);border-color:var(--brand)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:42px;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.burger i{display:block;width:18px;height:2px;background:var(--brand-deep);transition:transform .3s,opacity .3s}
+.burger[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] i:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;color:#f2faf6;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(120deg,#0e3b31 0%,#1f6f5c 55%,#2e8b74 100%);
+  z-index:-2;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-12vw;width:42vw;height:42vw;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,rgba(255,255,255,.18),rgba(255,255,255,0) 70%);
+  z-index:-1;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:4.2rem 0 3.6rem}
+.hero h1{font-size:clamp(1.75rem,1.1rem + 2.6vw,2.85rem);line-height:1.28;margin:.4rem 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffd6a8}
+.hero p.lead{font-size:1.02rem;max-width:34em;color:#d9efe7;margin:0 0 1.6rem}
+.badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.22rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:1px}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.4rem;border-radius:999px;font-weight:600;border:1px solid transparent;transition:transform .2s,background .25s,box-shadow .25s}
+.btn-primary{background:var(--accent);color:#2a1505}
+.btn-primary:hover,.btn-primary:focus-visible{background:#e08f46;transform:translateY(-2px);box-shadow:0 10px 22px rgba(208,128,58,.32)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.16)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* 通用 section */
+section{padding:3.6rem 0}
+.sec-head{max-width:52em;margin-bottom:1.9rem}
+.sec-head h2{font-size:clamp(1.35rem,1.05rem + 1.1vw,1.95rem);margin:.25rem 0 .6rem;line-height:1.35}
+.sec-head p{color:var(--ink-soft);margin:0}
+.eyebrow{color:var(--brand);font-size:.8rem;letter-spacing:.18em;font-weight:700;text-transform:uppercase}
+
+/* 数据 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-soft)}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s,border-color .28s;display:flex;flex-direction:column}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 34px rgba(18,72,60,.14);border-color:#c4ddd5}
+.card .thumb{overflow:hidden}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.08rem;margin:0;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.tag{display:inline-block;align-self:flex-start;background:var(--accent-soft);color:#8a4d15;font-size:.75rem;font-weight:600;padding:.12rem .6rem;border-radius:999px}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;font-size:.88rem;color:var(--ink-soft);transition:.22s}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search{padding:.5rem .95rem;border:1px solid var(--line);border-radius:999px;min-width:200px;flex:1;max-width:300px;font-size:.9rem;background:#fff}
+.search:focus{outline:2px solid var(--brand-light);outline-offset:1px}
+.empty-note{display:none;color:var(--ink-soft);font-size:.9rem;padding:.8rem 0}
+
+/* 章节列表 */
+.chapter-list{display:grid;gap:.7rem}
+.chapter{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.95rem 1.1rem;display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;transition:.25s}
+.chapter:hover{border-color:var(--brand-light);box-shadow:0 8px 20px rgba(18,72,60,.1)}
+.ch-no{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-light));color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.chapter h3{margin:0;font-size:1rem}
+.chapter p{margin:.15rem 0 0;font-size:.86rem;color:var(--ink-soft)}
+.ch-acts{display:flex;gap:.5rem;align-items:center}
+.icon-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;font-size:.82rem;color:var(--ink-soft);display:inline-flex;gap:.3rem;align-items:center;transition:.22s}
+.icon-btn:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.icon-btn.liked{background:#ffe9f0;border-color:#f3a9c0;color:#c02a5c}
+.icon-btn.faved{background:#eaf6f1;border-color:var(--brand-light);color:var(--brand-deep)}
+
+/* 特色横条 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.65rem}
+.checklist li{position:relative;padding-left:1.7rem;color:var(--ink-soft)}
+.checklist li::before{content:"✓";position:absolute;left:0;top:0;width:1.15rem;height:1.15rem;border-radius:50%;background:var(--brand);color:#fff;font-size:.72rem;display:grid;place-items:center;line-height:1}
+
+/* 评论/FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-weight:600;font-size:.98rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink)}
+.faq-q .arrow{transition:transform .28s;color:var(--brand)}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .34s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.05rem}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.93rem}
+
+/* 留言 */
+.comments{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.comment{display:flex;gap:.8rem;padding:.85rem 0;border-bottom:1px dashed var(--line)}
+.comment:last-child{border-bottom:0}
+.avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--accent-soft),#f2c79c);display:grid;place-items:center;font-weight:700;color:#8a4d15;flex:0 0 auto}
+.comment b{font-size:.92rem}
+.comment time{font-size:.78rem;color:var(--ink-soft);margin-left:.5rem}
+.comment p{margin:.25rem 0 0;font-size:.9rem;color:var(--ink-soft)}
+.more-wrap{text-align:center;margin-top:1.2rem}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 12px 26px rgba(0,0,0,.22)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 22px rgba(18,72,60,.3);opacity:0;pointer-events:none;transition:.3s;z-index:98}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-deep)}
+
+/* footer */
+footer.site{background:#0f2f28;color:#cfe4dc;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+footer.site h4{margin:0 0 .7rem;font-size:.95rem;color:#fff}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.88rem}
+footer.site a:hover{color:#ffd6a8}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.13);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9fc0b6}
+
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.8rem 0}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:768px){
+  .burger{display:flex}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);max-height:0;overflow:hidden;transition:max-height .32s ease;box-shadow:var(--shadow)}
+  nav.main.open{max-height:340px}
+  nav.main ul{flex-direction:column;gap:0;padding:.4rem 4vw 1rem}
+  nav.main li{border-bottom:1px solid var(--line)}
+  nav.main a{display:block;padding:.85rem .2rem;border:0}
+  .split{grid-template-columns:1fr}
+  .grid-2,.grid-3{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .chapter{grid-template-columns:auto 1fr;row-gap:.6rem}
+  .ch-acts{grid-column:1/-1;justify-content:flex-start}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>骑蛇难下 · 在线阅读专题</span>
+    <span>更新至 2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="骑蛇难下 首页">
+      <span class="logo-mark">骑</span>
+      <span>骑蛇难下</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">作品简介</a></li>
+        <li><a href="#chars">人物档案</a></li>
+        <li><a href="#chapters">章节速览</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">都市悬疑 · 长篇连载</span>
+        <h1>骑蛇难下全文免费阅读无删减版</h1>
+        <p class="lead">《骑蛇难下》是一部以城市暗流为背景、以人性抉择为内核的悬疑长篇。围绕一场意外卷入的交易、一本消失的账簿与一位固执的旧案记者，故事在紧张与人情之间反复拉扯。本页提供作品概览、人物档案、章节速览与阅读提示，帮助你顺畅追更。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">查看章节速览</a>
+          <a class="btn btn-ghost" href="#intro">了解作品背景</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜色下的城市街景，呼应骑蛇难下的都市悬疑氛围" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Works Overview</span>
+        <h2>作品简介：一场关于"下不来"的困局</h2>
+        <p>《骑蛇难下》的标题本身就点明了主题——一旦选择了这条路，想要回头就格外困难。故事以三个视角交替推进：一个被债务逼迫的年轻人、一位不肯放弃旧案的调查记者、一名在中立与良知之间摇摆的中间人。三条线索在一座南方城市里交汇，最终指向同一件被尘封五年的事。</p>
+      </div>
+      <div class="split">
+        <div>
+          <p>从叙事结构看，作品并未刻意制造惊悚，而是把紧张感放在日常生活的缝隙里：一次深夜转账、一通没有署名的电话、一份被反复涂改的账目。这些细节让"骑蛇难下"的处境变得可感——你以为自己在掌控局面，实际上只是被局面推着走。</p>
+          <p>在阅读体验上，全书的节奏前松后紧，前段侧重人物关系与城市生活质感，中段开始收束线索，后段则用连续的对话与细节反转完成情绪释放。对于喜欢冷静推理、又不排斥人情刻画的读者来说，这是一部耐读的作品。</p>
+          <ul class="checklist">
+            <li>三条主线并行，读起来不杂乱，适合分段追更</li>
+            <li>以真实城市肌理为底，场景细节扎实</li>
+            <li>人物动机清楚，几乎没有为反转而反转的设定</li>
+            <li>重点探讨选择与代价，读完有余味</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=70" alt="安静的室内书桌与台灯，适合阅读骑蛇难下全文的阅读角" loading="lazy" width="800" height="600">
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>168</strong><span>正文总章节数</span></div>
+        <div class="stat"><strong>72.6万</strong><span>正文总字数</span></div>
+        <div class="stat"><strong>3</strong><span>并行主线视角</span></div>
+        <div class="stat"><strong>4.7</strong><span>读者综合评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="chars">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Characters</span>
+        <h2>人物档案：谁在"蛇背"上进退两难</h2>
+        <p>人物是《骑蛇难下》最耐看的部分。三个主角各自有清晰的职业道德或生存逻辑，他们的相遇并非偶然，而是在同一条利益链条的不同位置彼此牵制。以下档案帮助你快速建立人物关系图。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=70" alt="骑蛇难下主角沈砚的侧影照片" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">主角</span>
+            <h3>沈砚 · 被债务推着走的年轻人</h3>
+            <p>原本在物流公司做调度，因替家人担保而背上债务。他并非英雄，只是在每个节点都选择了"先活下去"，这也让他的每次妥协都显得真实。全书最关键的转折发生在他决定不再替别人遮掩的那一刻。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=70" alt="骑蛇难下记者角色林澄的工作状态照片" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">调查者</span>
+            <h3>林澄 · 不肯撒手的旧案记者</h3>
+            <p>在一家地方媒体做深度报道，五年前曾接近过真相，却因证据不足被打回。她性格执拗，习惯用细节质疑结论，是推动整条线索向前的发动机。她与沈砚从互相试探到有限信任，是全书最有张力的一段关系。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=700&q=70" alt="骑蛇难下中间人角色周岐的照片" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">关键配角</span>
+            <h3>周岐 · 摇摆不定的中间人</h3>
+            <p>熟悉这座城市每一层关系，擅长把麻烦事变成"可以谈的事"。他既不是反派，也谈不上正直，而是那种被环境塑形的人。他的每一次沉默都在推动剧情，直到最后才把话说完整。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=70" alt="骑蛇难下配角程野的肖像照" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">配角</span>
+            <h3>程野 · 账簿的最后经手人</h3>
+            <p>他掌握着最关键的一页记录，却因为种种顾虑一直保持沉默。这个角色篇幅不多，但每次出场都改变信息量，属于"少而重"的类型。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=700&q=70" alt="骑蛇难下配角苏晚的日常照片" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">配角</span>
+            <h3>苏晚 · 沈砚的旧日同事</h3>
+            <p>她在故事中承担了情绪缓冲的作用，也是最先察觉到沈砚变化的人。她的存在让这部作品在冷硬的调查线之外，保有普通人的生活温度。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=70" alt="骑蛇难下配角老蔡的照片" loading="lazy" width="700" height="438"></div>
+          <div class="card-body">
+            <span class="tag">配角</span>
+            <h3>老蔡 · 守夜人与见证者</h3>
+            <p>在码头工作了二十多年，记性极好。他的证词零散琐碎，拼起来却恰好补上时间线的缺口。很多读者认为他的章节是最有市井气息的部分。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Chapters</span>
+        <h2>章节速览：按卷筛选你感兴趣的段落</h2>
+        <p>《骑蛇难下》全书分为四卷，共 168 章。下面按卷筛选并给出关键章节的内容提示，方便你快速定位。点击标签可过滤，也可在搜索框输入关键词检索章节名。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="章节筛选">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="vol1">第一卷 · 雨夜</button>
+        <button class="chip" data-filter="vol2">第二卷 · 账簿</button>
+        <button class="chip" data-filter="vol3">第三卷 · 回头路</button>
+        <button class="chip" data-filter="vol4">终卷 · 下蛇背</button>
+        <input class="search" id="chapterSearch" type="search" placeholder="搜索章节名，如"账簿"" aria-label="搜索章节">
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的章节，试试换一个关键词。</p>
+      <div class="chapter-list" id="chapterList">
+        <article class="chapter" data-vol="vol1" data-title="第一章 雨夜代驾">
+          <div class="ch-no">01</div>
+          <div><h3>第一章 雨夜代驾</h3><p>暴雨之夜，沈砚替人跑了一趟他本不该接的单子，行李箱的重量让他第一次感到不安。</p></div>
+          <div class="ch-acts">
+            <button class="icon-btn like" data-likes="186">♥ <span>186</span></button>
+            <button class="icon-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="chapter" data-vol="vol1" data-title="第九章 没有署名的电话">
+          <div class="ch-no">09</div>
+          <div><h3>第九章 没有署名的电话</h3><p>一通深夜来电只说了一句话就挂断，沈砚第一次意识到自己已经被盯上。</p></div>
+          <div class="ch-acts">
+            <button class="icon-btn like" data-likes="243">♥ <span>243</span></button>
+            <button class="icon-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="chapter" data-vol="vol2" data-title="第四十二章 账簿的缺页">
+          <div class="ch-no">42</div>
+          <div><h3>第四十二章 账簿的缺页</h3><p>林澄在旧档里找到了同一年的复印件，页码却对不上，一条被忽略的时间线浮出水面。</p></div>
+          <div class="ch-acts">
+            <button class="icon-btn like" data-likes="312">♥ <span>312</span></button>
+            <button class="icon-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="chapter" data-vol="vol2" data-title="第五十八章 码头的第三盏灯">
+          <div class="ch-no">58</div>
+          <div><h3>第五十八章 码头的第三盏灯</h3><p>老蔡回忆那晚的灯，随口一句"第三盏一直亮着"，成了整卷最关键的一句证词。</p></div>
+          <div class="ch-acts">
+            <button class="icon-btn like" data-likes="198">♥ <span>198</span></button>
+            <button class="icon-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="chapter" data-vol="vol3" data-title="第一百零四章 回头路">
+          <div class="ch-no">104</div>
+          <div><h3>第一百零四章 回头路</h3><p>沈砚有机会装作什么都没发生，但他在最后一刻选择把话说出口，全场气氛骤降。</p></div>
+          <div class="ch-acts">
+            <button class="icon-btn like" data-likes="401">♥ <span>401</span></button>
+            <button class="icon-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="chapter" data-vol="vol4" data-title="第一百六十八章 下蛇背">
+          <div class="ch-no">168</div>
+          <div><h3>第一百六十八章 下蛇背</h3><p>终章没有把一切讲满，而是留出一段空白。三个人的答案各不相同，代价也各自承担。</p></div>
+          <div class="ch-acts">
+            <button class="icon-btn like" data-likes="527">♥ <span>527</span></button>
+            <button class="icon-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <div class="more-wrap">
+        <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Reading Guide</span>
+        <h2>阅读指南：如何顺畅追读《骑蛇难下》</h2>
+        <p>长篇连载最容易出现的困扰是"读到一半忘了前面"。这里给出几条实用的阅读建议，帮助你把节奏和线索都握在手里，也便于讨论剧情时快速回忆。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" alt="摊开的书页与笔记本，用于记录骑蛇难下阅读笔记" loading="lazy" width="800" height="600">
+        <div>
+          <p>第一，建议按卷推进而不是跳章阅读。第一卷看似日常，实际埋了大量时间线和人物关系的伏笔，跳读容易在后半段失去"为什么他会这么做"的理解。</p>
+          <p>第二，随手记下两类信息：一是人物第一次出现的时间点，二是关键物件的经手顺序。账簿、灯、代驾单这三样东西贯穿全书，记住它们出现的位置，就能提前感受到作者的结构意图。</p>
+          <p>第三，不必纠结于"是否免费"。本页提供的是作品介绍、章节提示与阅读指引，用于了解情节走向和判断是否值得投入时间；正文是否可读、在哪里读，请以正版平台与官方渠道为准，这也是对创作者最基本的尊重。</p>
+          <ul class="checklist">
+            <li>按卷阅读，避免跳章丢失线索</li>
+            <li>记录人物首次出场与关键物件流转顺序</li>
+            <li>阅读中段时回看第一卷的对话，会发现大量双关</li>
+            <li>通过正版渠道阅读，支持作者持续更新</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Updates</span>
+        <h2>动态资讯：更新节奏与读者讨论焦点</h2>
+        <p>作品自连载以来保持稳定更新，以下整理了近期的更新安排和社区讨论中的高频话题，供追更读者参考。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">更新安排</span>
+            <h3>2026 年 12 月更新计划</h3>
+            <p>本月计划完成终卷余下的收尾章节与两篇番外，正文节奏为每周三、周六更新。番外将补充老蔡早年的经历与苏晚的视角，帮助读者理解终章中几处留白的用意。若遇章节调整，会提前在发布页说明。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">读者讨论</span>
+            <h3>终章留白为何引发两派意见</h3>
+            <p>终章没有把所有人的结局写满，一派读者认为这是克制的处理，另一派则希望得到明确答案。从文本看，作者在前文反复强调"选择"而非"结果"，留白恰好与这个主题一致，也让讨论空间延续下去。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">结构解析</span>
+            <h3>为什么第一卷看起来"慢"</h3>
+            <p>不少新读者反馈第一卷节奏偏缓。实际上，这一卷承担着建立城市空间与人物日常的任务，暴雨、代驾、夜班这些场景在后文都会被反复调用。把它当作铺垫来读，第二卷的推进感会明显增强。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">人物点评</span>
+            <h3>周岐：最难写但也最像真人的角色</h3>
+            <p>周岐几乎不做道德判断，只做权衡。他的每次选择都能找到现实中的对应逻辑，这让他既招人反感又难以完全否定。读者讨论中最常见的问题正是"如何评价周岐"，答案往往取决于你站在哪个位置看这件事。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题：关于阅读与内容的答疑</h2>
+        <p>下面汇总了读者最常提出的问题，点击标题即可展开查看说明。</p>
+      </div>
+      <div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">《骑蛇难下》是什么类型的作品？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>这是一部以都市为背景的悬疑长篇，主线围绕一桩旧案与一本账簿展开，包含调查、证词与人物抉择。它更接近现实向的叙事，而不是强推理的密室类型，节奏重点落在人物动机和关系变化上。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">标题里的"骑蛇难下"是什么意思？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>取自俗语式的比喻：上了蛇背，就很难安全下来。书中用它概括三个主角的共同处境——他们都在某个节点做了选择，之后只能继续向前，直到把代价付清。理解这层含义，有助于读懂终章的处理方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这本书适合什么样的读者？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>适合喜欢冷静叙事、能接受前段节奏偏缓、并且愿意留意细节伏笔的读者。如果你偏爱快节奏的强反转故事，可能需要调整一下阅读节奏；如果喜欢人物刻画和城市氛围，它会是很好的选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">长篇阅读中如何记住复杂的人物关系？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>建议用三位主角作为坐标轴，其余角色按"是否经手关键物件"来归类。这样能把人物关系压缩成一张简单的结构表，读后续章节时对照使用，比单纯记人名有效得多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本页是否提供正文内容？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>本页提供的是作品简介、人物档案、章节速览与阅读提示，用于帮助读者了解故事脉络和阅读顺序。完整正文请通过正版授权平台获取，支持创作者继续写作。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Community</span>
+        <h2>读后交流：他们这样评价《骑蛇难下》</h2>
+        <p>下面摘录了部分读者的读后感受，涉及剧情走向的部分已做模糊处理，以免影响首次阅读的体验。</p>
+      </div>
+      <div class="comments" id="comments">
+        <div class="comment">
+          <div class="avatar">陈</div>
+          <div>
+            <b>陈默</b><time>2026-11-21</time>
+            <p>第一卷我真的差点放弃，但看完第二卷就明白为什么要那样铺。码头的灯那一段太扎实了，老蔡的每句话都有用。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar">许</div>
+          <div>
+            <b>许清和</b><time>2026-11-28</time>
+            <p>最喜欢林澄，她不是那种无所不能的主角，很多时候就是靠一遍遍翻旧档，靠不肯承认自己错了的固执。</p>
+          </div>
+        </div>
+        <div class="comment hidden-comment" hidden>
+          <div class="avatar">周</div>
+          <div>
+            <b>周知涵</b><time>2026-12-01</time>
+            <p>周岐这个人物让我犹豫了很久。他做的事确实不好，但他每次的权衡都能看懂，这种人写起来最难。</p>
+          </div>
+        </div>
+        <div class="comment hidden-comment" hidden>
+          <div class="avatar">林</div>
+          <div>
+            <b>林小满</b><time>2026-12-02</time>
+            <p>终章留白我一开始不接受，后来重读了第一卷才发现前面已经给过答案了。作者确实克制，没把话说满。</p>
+          </div>
+        </div>
+      </div>
+      <div class="more-wrap">
+        <button class="btn btn-primary" id="moreComments">展开更多评论</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>关于本页</h4>
+        <p style="margin:0;font-size:.88rem;color:#a9c7bd">本页围绕《骑蛇难下》提供作品概览、人物档案、章节速览与阅读提示，帮助读者在正式阅读前建立清晰的故事脉络。所有内容仅用于阅读参考。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">作品简介</a></li>
+          <li><a href="#chars">人物档案</a></li>
+          <li><a href="#chapters">章节速览</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#talk">读后交流</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>阅读提示</h4>
+        <ul>
+          <li>建议按卷阅读，避免跳章</li>
+          <li>留意账簿、灯、代驾单三类线索</li>
+          <li>正文请通过正版渠道阅读</li>
+          <li>内容更新至 2026-12-03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>骑蛇难下 · 在线阅读专题 · 内容仅供参考</span>
+      <span>© 2026 骑蛇难下阅读指引</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="totop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"骑蛇难下",
+  "url":"https://example.com/qi-she-nan-xia",
+  "description":"骑蛇难下全文免费阅读无删减版专题页，提供作品简介、人物档案、章节速览与阅读指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/qi-she-nan-xia?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Book",
+  "name":"骑蛇难下",
+  "alternateName":"骑蛇难下全文免费阅读无删减版",
+  "bookFormat":"https://schema.org/EBook",
+  "inLanguage":"zh-CN",
+  "numberOfPages":"168",
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","ratingCount":"1268"},
+  "about":"都市悬疑长篇，讲述三位主角在旧案与账簿之间的抉择。"
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 章节筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var items=document.querySelectorAll('#chapterList .chapter');
+  var search=document.getElementById('chapterSearch');
+  var emptyNote=document.getElementById('emptyNote');
+  var activeFilter='all';
+  function applyFilter(){
+    var kw=(search.value||'').trim().toLowerCase();
+    var visible=0;
+    items.forEach(function(it){
+      var okVol=(activeFilter==='all'||it.dataset.vol===activeFilter);
+      var okKw=(!kw||it.dataset.title.toLowerCase().indexOf(kw)>-1);
+      var show=okVol&&okKw;
+      it.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyNote.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('is-active');});
+      c.classList.add('is-active');
+      activeFilter=c.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(btn.dataset.likes,10);
+      if(btn.classList.toggle('liked')){
+        n+=1;
+        showToast('已点赞，感谢支持');
+      }else{
+        n-=1;
+      }
+      btn.dataset.likes=n;
+      span.textContent=n;
+    });
+  });
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('faved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏列表':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){fallbackCopy(url);});
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;
+    ta.style.position='fixed';
+    ta.style.opacity='0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+    catch(e){showToast('复制失败，请手动复制地址');}
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 展开更多评论 */
+  var moreBtn=document.getElementById('moreComments');
+  moreBtn.addEventListener('click',function(){
+    var hidden=document.querySelectorAll('.hidden-comment');
+    var anyHidden=false;
+    hidden.forEach(function(c){
+      if(c.hidden){c.hidden=false;anyHidden=true;}
+    });
+    if(anyHidden){
+      moreBtn.textContent='收起评论';
+      showToast('已展开全部评论');
+    }else{
+      hidden.forEach(function(c){c.hidden=true;});
+      moreBtn.textContent='展开更多评论';
+    }
+  });
+
+  /* 回到顶部 */
+  var top=document.getElementById('totop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520)top.classList.add('show');
+    else top.classList.remove('show');
+  },{passive:true});
+  top.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
